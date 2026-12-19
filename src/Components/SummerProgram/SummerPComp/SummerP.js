@@ -18,18 +18,18 @@ export default class SummerP extends React.Component {
     return (
       <section id="SummerP">
         <div align="center">
-          {/* <p style={{ fontSize: 3.2 + "em" }}>
-            <b>Program information: click{" "}
-            <a href="./2026ProgramInformation.pdf">here</a></b>
-          </p> */}
           <p style={{ fontSize: 3.2 + "em" }}>
-          <b>Course list: click{" "}
-            <a href="./fallProgram2026.pdf">here</a></b>
+            <b>Summer program information: click{" "}
+            <a href="./2027_summer_information.pdf">here</a></b>
           </p>
-          {/* <p style={{ fontSize: 3.2 + "em" }}>
-          <b>Course prices and schedule: click{" "}
-            <a href="./2026CoursePrice.pdf">here</a></b>
-          </p> */}
+          <p style={{ fontSize: 3.2 + "em" }}>
+          <b>Summer course list: click{" "}
+            <a href="./2027_summer_course_list.pdf">here</a></b>
+          </p>
+          <p style={{ fontSize: 3.2 + "em" }}>
+          <b>Summer course prices: click{" "}
+            <a href="./2027_summer_prices">here</a></b>
+          </p>
         </div>
         <div class="row" align="center">
           <div class="column">
