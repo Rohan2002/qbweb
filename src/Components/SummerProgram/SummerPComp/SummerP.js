@@ -19,6 +19,10 @@ export default class SummerP extends React.Component {
       <section id="SummerP">
         <div align="center">
           <p style={{ fontSize: 3.2 + "em" }}>
+            <b>Spring program information: click{" "}
+            <a href="./2027_spring_brochure.png">here</a></b>
+          </p>
+          <p style={{ fontSize: 3.2 + "em" }}>
             <b>Summer program information: click{" "}
             <a href="./2027_summer_information.pdf">here</a></b>
           </p>
