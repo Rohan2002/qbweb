@@ -1,6 +1,6 @@
 import React from "react";
 import "./Contact.css";
-import { Header } from "semantic-ui-react";
+import { Header, Image } from "semantic-ui-react";
 import PR from "../ContactImage/Option2_Passing_Rates.jpeg";
 
 export default class ContactMap extends React.Component {
@@ -17,6 +17,8 @@ export default class ContactMap extends React.Component {
             className={"map-iframe"}
             allowfullscreen=""
           ></iframe>
+        </div>
+        <div>
           <Image src={PR}></Image>
         </div>
       </div>
