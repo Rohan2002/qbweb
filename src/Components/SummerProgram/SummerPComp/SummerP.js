@@ -31,7 +31,7 @@ export default class SummerP extends React.Component {
             <a href="./2027_summer_course_list.pdf">here</a></b>
           </p>
           <p style={{ fontSize: 3.2 + "em" }}>
-          <b>Summer course prices and schedules: click{" "}
+          <b>Summer course tuition and schedules: click{" "}
             <a href="./2027_summer_prices.pdf">here</a></b>
           </p>
         </div>
